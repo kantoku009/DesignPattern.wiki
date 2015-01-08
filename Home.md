@@ -1,0 +1,2 @@
+#オブザーバーパターン(Observer Pattern)
+
